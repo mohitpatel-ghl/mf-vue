@@ -85,7 +85,7 @@ module.exports = {
             }
         }),
         sentryWebpackPlugin({
-            authToken: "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",
+            authToken: process.env.SENTRY_AUTH_TOKEN,
             org: 'mohit-personal',
             project: 'remote-app1',
             moduleMetadata: ({ release }) => ({
